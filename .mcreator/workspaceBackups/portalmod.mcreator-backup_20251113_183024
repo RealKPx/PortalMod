@@ -1,0 +1,121 @@
+{
+  "mod_elements": [
+    {
+      "name": "PortalGun",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portal_gun",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/portalmod/item/PortalGunItem.java",
+          "src/main/resources/assets/portalmod/models/item/portal_gun.json"
+        ]
+      }
+    },
+    {
+      "name": "PortalOrangeShoot",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portal_orange_shoot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/portalmod/entity/PortalOrangeShootEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "PortalGunRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portal_gun_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/portalmod/procedures/PortalGunRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PortalOrangeShootProjectileHitsBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portal_orange_shoot_projectile_hits_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/portalmod/procedures/PortalOrangeShootProjectileHitsBlockProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:PortalGun"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.portalmod.portal_gun": "Portal Gun"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/portalmod/init/PortalmodModItems.java",
+      "src/main/java/net/mcreator/portalmod/init/PortalmodModEntities.java",
+      "src/main/java/net/mcreator/portalmod/init/PortalmodModEntityRenderers.java",
+      "src/main/java/net/mcreator/portalmod/PortalmodMod.java",
+      "src/main/java/net/mcreator/portalmod/init/PortalmodModTabs.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "portalmod",
+    "modName": "PortalMod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.portalmod"
+  },
+  "mcreatorVersion": 202500344519
+}
