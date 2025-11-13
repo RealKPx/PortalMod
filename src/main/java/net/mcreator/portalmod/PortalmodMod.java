@@ -18,6 +18,10 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.portalmod.init.PortalmodModTabs;
+import net.mcreator.portalmod.init.PortalmodModItems;
+import net.mcreator.portalmod.init.PortalmodModEntities;
+
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.Map;
 import java.util.List;
@@ -35,6 +39,9 @@ public class PortalmodMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		PortalmodModItems.REGISTRY.register(modEventBus);
+		PortalmodModEntities.REGISTRY.register(modEventBus);
+		PortalmodModTabs.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}
